@@ -1,0 +1,4 @@
+const request = async (path, options={}) => { const r=await fetch(path,{headers:{'Content-Type':'application/json',...(options.headers||{})},...options}); if(!r.ok) throw new Error(await r.text()); return r.json() }
+export const api={
+ dashboard:()=>request('/api/dashboard'), students:()=>request('/api/students'), recruiters:()=>request('/api/recruiters'), drives:()=>request('/api/drives'), matches:(id)=>request(`/api/drives/${id}/matches`), conflicts:()=>request('/api/schedules/conflicts'), offers:()=>request('/api/offers'), analytics:()=>request('/api/analytics'), training:()=>request('/api/training-insights'), notifications:()=>request('/api/notifications'), createDrive:(x)=>request('/api/drives',{method:'POST',body:JSON.stringify(x)}), updateOffer:(id,x)=>request(`/api/offers/${id}`,{method:'PATCH',body:JSON.stringify(x)})
+}

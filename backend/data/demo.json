@@ -1,0 +1,279 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Rahul Kumar",
+      "roll": "21CS001",
+      "branch": "CSE",
+      "cgpa": 8.4,
+      "readiness": 92,
+      "status": "Ready",
+      "skills": [
+        "Python",
+        "SQL",
+        "React",
+        "Projects"
+      ],
+      "gaps": [
+        "Power BI"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ananya Singh",
+      "roll": "21IT014",
+      "branch": "IT",
+      "cgpa": 8.1,
+      "readiness": 87,
+      "status": "Ready",
+      "skills": [
+        "Java",
+        "ML",
+        "Communication"
+      ],
+      "gaps": [
+        "Docker"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Vikram Patel",
+      "roll": "21ECE023",
+      "branch": "ECE",
+      "cgpa": 7.6,
+      "readiness": 74,
+      "status": "Developing",
+      "skills": [
+        "C++",
+        "Data Structures"
+      ],
+      "gaps": [
+        "AWS",
+        "Power BI"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Neha Desai",
+      "roll": "21CSE045",
+      "branch": "CSE",
+      "cgpa": 7.2,
+      "readiness": 58,
+      "status": "Developing",
+      "skills": [
+        "JavaScript"
+      ],
+      "gaps": [
+        "SQL",
+        "Projects",
+        "Communication"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Arjun Mehta",
+      "roll": "21ME067",
+      "branch": "ME",
+      "cgpa": 6.8,
+      "readiness": 42,
+      "status": "At Risk",
+      "skills": [
+        "Java",
+        "Web Dev"
+      ],
+      "gaps": [
+        "SQL",
+        "Aptitude",
+        "Interview"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sneha Iyer",
+      "roll": "21EEE082",
+      "branch": "EEE",
+      "cgpa": 8.7,
+      "readiness": 89,
+      "status": "Ready",
+      "skills": [
+        "Python",
+        "Embedded",
+        "Communication"
+      ],
+      "gaps": [
+        "Cloud"
+      ]
+    }
+  ],
+  "recruiters": [
+    {
+      "id": 1,
+      "name": "TCS",
+      "industry": "IT Services",
+      "activeDrives": 1,
+      "engagement": "High"
+    },
+    {
+      "id": 2,
+      "name": "Infosys",
+      "industry": "Technology",
+      "activeDrives": 1,
+      "engagement": "High"
+    },
+    {
+      "id": 3,
+      "name": "Amazon",
+      "industry": "E-commerce",
+      "activeDrives": 1,
+      "engagement": "Medium"
+    },
+    {
+      "id": 4,
+      "name": "Wipro",
+      "industry": "IT Services",
+      "activeDrives": 1,
+      "engagement": "High"
+    }
+  ],
+  "drives": [
+    {
+      "id": 1,
+      "company": "TCS",
+      "role": "System Engineer",
+      "date": "2025-03-12",
+      "time": "10:00",
+      "venue": "Auditorium A",
+      "status": "Upcoming",
+      "ctc": "8-12 LPA",
+      "eligibility": "CSE/IT/ECE \u00b7 CGPA 7.5+",
+      "skills": [
+        "Python",
+        "SQL",
+        "Projects"
+      ]
+    },
+    {
+      "id": 2,
+      "company": "Infosys",
+      "role": "Software Developer",
+      "date": "2025-03-15",
+      "time": "09:30",
+      "venue": "Lab 2",
+      "status": "Upcoming",
+      "ctc": "7-10 LPA",
+      "eligibility": "CSE/IT \u00b7 CGPA 7.0+",
+      "skills": [
+        "Java",
+        "DSA",
+        "Communication"
+      ]
+    },
+    {
+      "id": 3,
+      "company": "Amazon",
+      "role": "SDE Intern",
+      "date": "2025-03-18",
+      "time": "11:00",
+      "venue": "Auditorium A",
+      "status": "Scheduled",
+      "ctc": "9 LPA",
+      "eligibility": "CSE/IT \u00b7 CGPA 8.0+",
+      "skills": [
+        "DSA",
+        "React",
+        "SQL"
+      ]
+    },
+    {
+      "id": 4,
+      "company": "Wipro",
+      "role": "Project Engineer",
+      "date": "2025-03-20",
+      "time": "14:00",
+      "venue": "Lab 1",
+      "status": "Upcoming",
+      "ctc": "6.5-8 LPA",
+      "eligibility": "All branches \u00b7 CGPA 6.5+",
+      "skills": [
+        "Java",
+        "SQL",
+        "Communication"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": 1,
+      "student": "Rahul Kumar",
+      "company": "Amazon",
+      "ctc": "12.0 LPA",
+      "offer": "Offer Accepted",
+      "documents": "Complete",
+      "joining": "Joined",
+      "next": "Joining date"
+    },
+    {
+      "id": 2,
+      "student": "Ananya Singh",
+      "company": "Infosys",
+      "ctc": "10.5 LPA",
+      "offer": "Accepted",
+      "documents": "Complete",
+      "joining": "Joined",
+      "next": "Post-joining support"
+    },
+    {
+      "id": 3,
+      "student": "Vikram Patel",
+      "company": "Amazon",
+      "ctc": "9.0 LPA",
+      "offer": "Selected",
+      "documents": "Complete",
+      "joining": "Pending",
+      "next": "Upload documents"
+    },
+    {
+      "id": 4,
+      "student": "Neha Desai",
+      "company": "Wipro",
+      "ctc": "8.0 LPA",
+      "offer": "Offer Cancelled",
+      "documents": "Pending",
+      "joining": "Pending",
+      "next": "Follow-up"
+    },
+    {
+      "id": 5,
+      "student": "Arjun Mehta",
+      "company": "HCL",
+      "ctc": "6.5 LPA",
+      "offer": "Rejected",
+      "documents": "\u2014",
+      "joining": "\u2014",
+      "next": "Training support"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "title": "TCS shortlist published",
+      "body": "Check interview details and preparation guidance.",
+      "time": "2h ago",
+      "type": "success"
+    },
+    {
+      "id": 2,
+      "title": "Infosys interview rescheduled",
+      "body": "The drive moved to 2:00 PM. Conflict check completed.",
+      "time": "5h ago",
+      "type": "info"
+    },
+    {
+      "id": 3,
+      "title": "Documents due",
+      "body": "31 students have pending placement documents.",
+      "time": "1d ago",
+      "type": "warning"
+    }
+  ]
+}
